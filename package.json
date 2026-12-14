@@ -46,10 +46,10 @@
     "tree:export": "pnpm run tree --silent > .project-structure.txt"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@base-ui/react": "^1.9.0",
     "@tabler/icons-react": "^3.55.0",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "motion": "^14.14.0",
