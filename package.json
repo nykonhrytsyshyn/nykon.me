@@ -47,7 +47,7 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@tabler/icons-react": "^3.55.0",
     "astro": "^7.5.3",
     "class-variance-authority": "^0.7.1",
